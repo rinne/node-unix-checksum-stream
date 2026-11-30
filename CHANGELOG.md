@@ -1,8 +1,8 @@
 Changelog
 =========
 
-Unreleased
-----------
+2.8.0
+-----
 
 - Uses Node's own stream module instead of readable-stream (was
   ^3, whose successor needs Node.js 12.22). The library still runs

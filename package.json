@@ -1,6 +1,6 @@
 {
 	"name": "unix-checksum-stream",
-	"version": "2.7.1",
+	"version": "2.8.0",
 	"description": "Stream and promise wrapper over unix-checksum and crypto hashes",
 	"main": "index.js",
 	"scripts": {
