@@ -14,7 +14,7 @@
 		"optist": "^3.0.2"
 	},
 	"devDependencies": {
-		"readable-test-data-stream": "^0.2.0"
+		"readable-test-data-stream": "^0.3.0"
 	},
 	"repository": {
 		"type": "git",
